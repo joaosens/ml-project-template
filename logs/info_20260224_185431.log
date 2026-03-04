@@ -1,0 +1,3 @@
+2026-02-24 18:54:31,904 - INFO - train - Starting training
+2026-02-24 18:54:39,105 - INFO - train - Model Accuracy 0.0
+2026-02-24 18:54:39,122 - INFO - train - Model saved at models/model.pkl

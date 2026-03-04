@@ -1,0 +1,16 @@
+data:
+  path: "data/data.csv"
+  target_column: "target"
+
+model:
+  type: "hgb"
+  params:
+    max_iter: 50
+    max_depth: 3
+    learning_rate: 0.1
+    random_state: 42
+training:
+  test_size: 0.5
+  random_state: 42
+  
+  
